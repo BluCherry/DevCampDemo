@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 [RequireComponent(typeof(AudioSource))]
@@ -78,6 +79,7 @@ public class TimedSpawner : MonoBehaviour
         } else
         {
             Instantiate(ObjectToSpawn, gameObject.transform.position, Quaternion.identity, null);
+            AudioManager.audioManager?.playAudio(soundfile, 1);
         }
         Debug.Log("Spawning", gameObject);
     }

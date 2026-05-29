@@ -107,6 +107,7 @@ GameObject:
   - component: {fileID: 6247357420047954399}
   - component: {fileID: 8244840708386827219}
   - component: {fileID: 4286670185211429995}
+  - component: {fileID: 4577632572764724847}
   m_Layer: 6
   m_Name: Orange Guy
   m_TagString: Player
@@ -124,7 +125,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.7607, y: 2.7607, z: 2.7607}
+  m_LocalScale: {x: 2.3116999, y: 2.3116999, z: 2.3116999}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3847700697519696466}
@@ -206,7 +207,7 @@ Rigidbody2D:
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: bad82e0616d9fb94781086f0d3fbb5a3, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -227,7 +228,7 @@ CapsuleCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: bad82e0616d9fb94781086f0d3fbb5a3, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -295,7 +296,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   maxHealth: 10
   currentHealth: 0
-  immunityTime: 0.2
+  immunityTime: 0.5
   immunityVisible: 1
   immortal: 0
   sound: {fileID: 8300000, guid: 4cd4f2ecb931b40489162cea588252ca, type: 3}
@@ -347,6 +348,44 @@ MonoBehaviour:
   action1: {fileID: 0}
   action2: {fileID: 0}
   action3: {fileID: 0}
+--- !u!114 &4577632572764724847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3847700696771471602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdd7ef20b6f616f4eb0281a1d0b2b0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectibleManager
+  coinsCollected: 0
+  showCoins: 0
+  coinsCollectedGoal: 0
+  coinGoalAmount: 0
+  ammoCollected: 0
+  showAmmo: 0
+  coinCount: {fileID: 0}
+  ammoCount: {fileID: 0}
+  keyCollected: 0
+  keyImage: {fileID: 0}
+  showKey: 0
+  coinSound: {fileID: 0}
+  ammoSound: {fileID: 0}
+  healthSound: {fileID: 8300000, guid: 697887a5e855f43088dd0b2df764b40d, type: 3}
+  keySound: {fileID: 0}
+  soundVolume: 1
+  playSound: 0
+  goalSound: {fileID: 0}
+  volume: 1
+  changeScene: 0
+  sceneChangeDelay: 0
+  sceneName: 
+  enableAnObject: 0
+  TargetObject: {fileID: 0}
+  DisableAtStart: 0
+  completed: 0
 --- !u!1 &3847700697052028128
 GameObject:
   m_ObjectHideFlags: 0

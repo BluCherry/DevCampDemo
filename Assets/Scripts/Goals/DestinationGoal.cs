@@ -66,6 +66,7 @@ public class DestinationGoal : MonoBehaviour, ICompletible
             // play a sound
             if (playSound)
             {
+                GameObject.Find("Soundtrack").SetActive(false);
                 AudioManager.audioManager?.playAudio(sound, volume);
             }
 
