@@ -2269,6 +2269,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1784299915}
     m_Modifications:
+    - target: {fileID: 733708332, guid: b07c97dce03a448c58ec2d45fb12d191, type: 3}
+      propertyPath: soundtrack.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 733708332, guid: b07c97dce03a448c58ec2d45fb12d191, type: 3}
+      propertyPath: soundtrack.Array.data[0].audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: ed1fc4786f2734f2e8e60889e2f103f9, type: 3}
     - target: {fileID: 733708333, guid: b07c97dce03a448c58ec2d45fb12d191, type: 3}
       propertyPath: Loop
       value: 1
@@ -2657,6 +2665,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1784299915}
     m_Modifications:
+    - target: {fileID: 1650827455744497157, guid: 7c9d85304bd754ea2b8ebd043f05f218, type: 3}
+      propertyPath: currentSceneIndex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5605006677586594130, guid: 7c9d85304bd754ea2b8ebd043f05f218, type: 3}
       propertyPath: m_Name
       value: SceneController
@@ -4913,7 +4925,7 @@ RectTransform:
   m_GameObject: {fileID: 1752207714}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.78325, y: 0.78325, z: 0.78325}
+  m_LocalScale: {x: 1.7580045, y: 1.7580045, z: 1.7580045}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 43629972}
@@ -4921,7 +4933,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -51}
+  m_AnchoredPosition: {x: 0, y: -109.52}
   m_SizeDelta: {x: 254.648, y: 33.863}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1752207716
@@ -5224,7 +5236,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -5437,6 +5449,18 @@ PrefabInstance:
       value: 373.66168
       objectReference: {fileID: 0}
     - target: {fileID: 3954074359052580252, guid: c9f16918f2beebe4d97ebc51151efc07, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.296
+      objectReference: {fileID: 0}
+    - target: {fileID: 3954074359052580252, guid: c9f16918f2beebe4d97ebc51151efc07, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.296
+      objectReference: {fileID: 0}
+    - target: {fileID: 3954074359052580252, guid: c9f16918f2beebe4d97ebc51151efc07, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.296
+      objectReference: {fileID: 0}
+    - target: {fileID: 3954074359052580252, guid: c9f16918f2beebe4d97ebc51151efc07, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -5466,11 +5490,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3954074359052580252, guid: c9f16918f2beebe4d97ebc51151efc07, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -50
+      value: -108
       objectReference: {fileID: 0}
     - target: {fileID: 3954074359052580252, guid: c9f16918f2beebe4d97ebc51151efc07, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -112
+      value: -236
       objectReference: {fileID: 0}
     - target: {fileID: 3954074359052580252, guid: c9f16918f2beebe4d97ebc51151efc07, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5522,7 +5546,7 @@ GameObject:
   - component: {fileID: 1874975160}
   - component: {fileID: 1874975159}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: UI
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5557,7 +5581,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -5871,6 +5895,10 @@ PrefabInstance:
       propertyPath: healthUI
       value: 
       objectReference: {fileID: 1829882917}
+    - target: {fileID: 7434008087411494332, guid: 3dce906a596e3924bb7ff57359344b2e, type: 3}
+      propertyPath: automaticRespawn
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5903,14 +5931,14 @@ RectTransform:
   m_GameObject: {fileID: 2075589945}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.4525, y: 1.4525, z: 1.4525}
+  m_LocalScale: {x: 3.2601361, y: 3.2601361, z: 3.2601361}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1804364833}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 20}
+  m_AnchoredPosition: {x: 0, y: 49.836}
   m_SizeDelta: {x: 242.5947, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2075589947
@@ -6891,7 +6919,6 @@ SceneRoots:
   - {fileID: 3972858901307683295}
   - {fileID: 195031058}
   - {fileID: 2065209728}
-  - {fileID: 1874975162}
   - {fileID: 973644880}
   - {fileID: 964006275}
   - {fileID: 489226925}
@@ -6899,3 +6926,4 @@ SceneRoots:
   - {fileID: 1219725196}
   - {fileID: 1514583597}
   - {fileID: 1804364833}
+  - {fileID: 1874975162}

@@ -108,6 +108,7 @@ GameObject:
   - component: {fileID: 8244840708386827219}
   - component: {fileID: 4286670185211429995}
   - component: {fileID: 4577632572764724847}
+  - component: {fileID: 7434008087411494332}
   m_Layer: 6
   m_Name: Orange Guy
   m_TagString: Player
@@ -386,6 +387,24 @@ MonoBehaviour:
   TargetObject: {fileID: 0}
   DisableAtStart: 0
   completed: 0
+--- !u!114 &7434008087411494332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3847700696771471602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cf9aa61981ec1148ab37604c2baad13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Respawn
+  deathScreen: {fileID: 0}
+  gameOverScene: 1
+  automaticRespawn: 0
+  respawnTime: 0
+  reloadScene: 0
+  stopTime: 1
 --- !u!1 &3847700697052028128
 GameObject:
   m_ObjectHideFlags: 0
